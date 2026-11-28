@@ -16,27 +16,22 @@ import java.util.stream.Stream;
 public class DomainsList {
     private static final String DomainsDirectory = "Proxies";
 
-    private static ArrayList<String> Domains = new ArrayList<>();
-    private static ArrayList<String> Exclude = new ArrayList<>();
+    private static final ArrayList<String> Domains = new ArrayList<>();
+    private static final ArrayList<String> Exclude = new ArrayList<>();
 
     private static final ObjectMapper Mapper = new ObjectMapper();
 
     public static void Init() {
-        RefreshDomains();
-
         new Thread(() -> {
+            RefreshDomains();
+
             try {
                 TimeUnit.MINUTES.sleep(2);
             } catch (InterruptedException _) {}
-
-            RefreshDomains();
         }).start();
     }
 
     public static void RefreshDomains() {
-        ArrayList<String> Domains_Prepared = new ArrayList<>();
-        ArrayList<String> Exclude_Prepared = new ArrayList<>();
-
         try ( Stream<Path> Stream = Files.list( Paths.get(DomainsDirectory) ) ) {
             Stream.filter(Files::isReadable).forEach( Path -> {
                 File File = new File( Path.toString() );
@@ -59,7 +54,7 @@ public class DomainsList {
                                     DNS_Domain += ".";
                                 }
 
-                                Domains_Prepared.add(DNS_Domain);
+                                Domains.add(DNS_Domain);
                             }
                         }
                     }
@@ -79,7 +74,7 @@ public class DomainsList {
                                     DNS_Domain += ".";
                                 }
 
-                                Exclude_Prepared.add(DNS_Domain);
+                                Exclude.add(DNS_Domain);
                             }
                         }
                     }
@@ -90,9 +85,6 @@ public class DomainsList {
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
-
-        Domains = Domains_Prepared;
-        Exclude = Exclude_Prepared;
     }
 
     public static boolean IsValidDomain(String Domain) {
