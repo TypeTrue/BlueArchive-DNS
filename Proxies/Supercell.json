@@ -1,0 +1,36 @@
+{
+  "Name" : "Supercell",
+
+  "List" : {
+    "Supercell_Website" : [
+      "*.supercell.com",
+      "*.supercellid.com",
+      "*.supercellstore.com",
+      "*.supercellgames.com",
+      "*.supercellcreators.com"
+    ],
+    "BrawlStars" : [
+      "*.brawlstars.com",
+      "*.brawlstarsgame.com"
+    ],
+    "ClashOfClans" : [
+      "*.clash.com",
+      "*.clashofclans.com"
+    ],
+    "ClashRoyale" : [
+      "*.clashroyale.com"
+    ],
+    "OtherGames" : [
+      "*.hayday.com",
+      "*.haydaygame.com",
+      "*.boombeach.com",
+      "*.hayday.com",
+      "*.haydaygame.com",
+      "*.clashmini.com",
+      "*.squadbusters.com"
+    ],
+    "Other" : [
+      "*.mo.co"
+    ]
+  }
+}

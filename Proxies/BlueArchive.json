@@ -1,0 +1,47 @@
+{
+  "Name" : "Blue Archive",
+
+  "Exclude" : {
+    "Signing" : [
+      "signin.nexon.com"
+    ],
+    "Web" : [
+      "www.nexon.com",
+      "forum.nexon.com",
+      "nexon.com"
+    ]
+  },
+
+  "Steam" : [
+    "store.steampowered.com"
+  ],
+
+  "List" : {
+    "WebSite" : [
+      "*.bluearchive.com",
+      "*.bluearchive.jp",
+      "*.nexon.io",
+      "*.nexon.com"
+    ],
+
+    "CDN" : [
+      "*.nexoncdn.co.kr"
+    ],
+
+    "GameAd" : [
+      "a2-17-242-122.deploy.static.akamaitechnologies.com"
+    ],
+
+    "GameAPI" : [
+      "d30y0swoxkbnsm.cloudfront.net",
+      "bolo7yechd.execute-api.ap-northeast-1.amazonaws.com",
+      "d2vaidpni345rp.cloudfront.net",
+      "a23-197-162-109.deploy.static.akamaitechnologies.com"
+    ],
+
+    "GameAPI_Other" : [
+      "dszw1qtcnsa5e.cloudfront.net",
+      "doy2mn9upadnk.cloudfront.net"
+    ]
+  }
+}
