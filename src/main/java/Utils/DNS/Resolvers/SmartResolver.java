@@ -45,7 +45,7 @@ public class SmartResolver {
         int Q_Type = Question.getType();
         int Q_Class = Question.getDClass();
 
-        if (Q_Class == DClass.IN && DomainsList.IsValidDomain(Q_Name)) {
+        if (Q_Class == DClass.IN && DomainsList.IsValidDomain(Q_Name)) { // Подмена на воооот здесь
             if (Q_Type == Type.A) { return CompletableFuture.completedFuture(BuildSpoofedAResponse(Query, Question)); }
             if (Q_Type == Type.AAAA || Q_Type == Type.HTTPS || Q_Type == Type.SVCB) { return CompletableFuture.completedFuture(BuildEmptyNoErrorResponse(Query, Question)); }
         }

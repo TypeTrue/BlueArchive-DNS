@@ -1,0 +1,11 @@
+{
+  "Name" : "Claude AI",
+
+  "Web": [
+    "*.anthropic.com",
+    "*.claude.ai",
+    "*.claude.com",
+    "*.claudeusercontent.com",
+    "*.clau.de"
+  ]
+}
